@@ -1,0 +1,2 @@
+Model Architecture,Accuracy,Macro Precision,Macro Recall,Macro F1-Score
+High-Accuracy Attention-MOGKAN (MHSA + KAN),0.9592439456585942,0.9247114211504484,0.9185953652084253,0.9190312864204652

@@ -1,0 +1,2 @@
+Model Architecture,Accuracy,Macro Precision,Macro Recall,Macro F1-Score
+Cascade Mixture-of-Experts (Hierarchical + Micro-Specialists),0.9669226225634967,0.9339004693447306,0.9266823285272824,0.9278402690884653

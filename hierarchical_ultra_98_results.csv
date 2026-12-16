@@ -1,0 +1,2 @@
+Model Architecture,Best Epoch,Stage 1 (Organ) Accuracy,Final Accuracy,Macro Precision,Macro Recall,Macro F1-Score
+Bayesian-Gated Ultra Hierarchical Classifier,34,0.9852333136444182,0.9686946249261665,0.9667472820540721,0.9623025700313682,0.9628396342666224

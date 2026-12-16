@@ -1,0 +1,2 @@
+Model Architecture,Best Epoch,Stage 1 (Organ System) Accuracy,Final Accuracy,Macro Precision,Macro Recall,Macro F1-Score
+Hierarchical Organ-Subtype Multi-Task Classifier,17,0.9846426461901949,0.9704666272888364,0.9661593854595377,0.9604698862660388,0.9620065737325416

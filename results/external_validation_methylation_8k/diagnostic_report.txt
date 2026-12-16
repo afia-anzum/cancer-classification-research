@@ -1,0 +1,38 @@
+1. Loading primary multi-omics dataset and external methylation CSV...
+Matched features between primary & external CSV: 0
+No direct feature name match found; using all 40 CpG features from external CSV aligned by position/zero-padding.
+[Fold 1] Internal Test Acc: 93.43%
+[Fold 2] Internal Test Acc: 94.01%
+[Fold 3] Internal Test Acc: 92.86%
+[Fold 4] Internal Test Acc: 94.35%
+[Fold 5] Internal Test Acc: 93.20%
+
+================ EXTERNAL VALIDATION (dna_methylation_multicancer_8k.csv) ================
+Internal 5-Fold Mean Acc : 93.57% ± 0.54%
+External Samples         : 8500
+External Accuracy        : 7.39% (0.0739)
+Macro Precision          : 0.74% (0.0074)
+Macro Recall             : 10.00% (0.1000)
+Macro F1-Score           : 1.38% (0.0138)
+============================================================================================
+              precision    recall  f1-score   support
+
+   TCGA-BLCA       0.00      0.00      0.00       558
+   TCGA-BRCA       0.00      0.00      0.00      1758
+   TCGA-COAD       0.00      0.00      0.00       853
+   TCGA-KIRC       0.07      1.00      0.14       628
+   TCGA-LIHC       0.00      0.00      0.00       696
+   TCGA-LUAD       0.00      0.00      0.00      1018
+   TCGA-LUSC       0.00      0.00      0.00       871
+   TCGA-PRAD       0.00      0.00      0.00       839
+   TCGA-STAD       0.00      0.00      0.00       670
+   TCGA-THCA       0.00      0.00      0.00       609
+
+    accuracy                           0.07      8500
+   macro avg       0.01      0.10      0.01      8500
+weighted avg       0.01      0.07      0.01      8500
+
+================ BASELINE EXTERNAL COMPARISON ================
+Logistic Regression  -> Ext Acc: 7.39% | Ext Macro F1: 1.38%
+SVM (RBF)            -> Ext Acc: 6.56% | Ext Macro F1: 1.23%
+Random Forest        -> Ext Acc: 7.16% | Ext Macro F1: 1.34%

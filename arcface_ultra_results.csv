@@ -1,0 +1,2 @@
+Model Architecture,Best Epoch,Accuracy,Macro Precision,Macro Recall,Macro F1-Score
+Attention-MOGKAN + ArcFace Angular Margin Loss,35,0.9686946249261665,0.9370678213536177,0.9309853895624045,0.9330870508930353

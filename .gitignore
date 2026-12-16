@@ -1,0 +1,59 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# Model checkpoints and trained models
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+
+# Large raw datasets
+/mRNA_miRNA_Meth_integrated.csv
+/validation/mRNA_miRNA_Meth_integrated.csv
+/dna_methylation_multicancer_8k.csv
+/cancer types.mat
+/important folder.zip
+
+
+# Patient/sample-level predictions and identifiers
+**/*prediction*.csv
+**/patients.csv
+**/manifest.csv
+/cptac3_gdc_manifest_summary.csv
+
+# NumPy data and split files
+*.npz
+
+
+# Model checkpoints
+**/*.pt
+**/*.pth
+**/*.ckpt
+
+# macOS metadata
+**/.DS_Store
+
+# Sample-level omics datasets - keep local
+/cancer_types_external.csv
+/validation/mRNA_miRNA_Meth_integrated.csv
+
+
+# Local experiment backup directories
+/testing/baseline_comparison_backup/
+/testing/hierarchical_final_cv_backup/
+/external validation/external_validation_pilot_backup/

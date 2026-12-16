@@ -1,0 +1,2 @@
+Model Architecture,Best Epoch,Accuracy,Macro Precision,Macro Recall,Macro F1-Score
+Attention-MOGKAN + MAD Filtering & Quantile Transformation,13,0.9722386296515062,0.9660555030354737,0.9676925886292653,0.9658933406111805

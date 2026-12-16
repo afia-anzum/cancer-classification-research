@@ -1,0 +1,2 @@
+Model Architecture,Accuracy,Macro Precision,Macro Recall,Macro F1-Score
+Tri-Model Soft Voting Ensemble (Attention-MOGKAN + MLP + RF),0.9556999409332546,0.9196106569800735,0.9047158657115244,0.9103480688101309

@@ -1,0 +1,2 @@
+Model Architecture,Best Epoch,Accuracy,Macro Precision,Macro Recall,Macro F1-Score
+Graph Attention Network with PPI Gating (MOGAT-PPI),8,0.9551092734790313,0.9155751609983458,0.9096490980696519,0.9100098465128132

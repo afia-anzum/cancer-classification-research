@@ -1,0 +1,2 @@
+Model Architecture,Best Epoch,Accuracy,Macro Precision,Macro Recall,Macro F1-Score
+Advanced Variance Filtering + MinMax + Attentive Net,42,0.9533372711163615,0.9330883551023368,0.9491587171788045,0.9373128588856237

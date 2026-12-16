@@ -1,0 +1,2 @@
+Model Architecture,Best Epoch,Accuracy,Macro Precision,Macro Recall,Macro F1-Score
+Sequential Attentive TabNet-KAN,23,0.9633786178381571,0.9650915555832411,0.954052818841651,0.9573792109256202

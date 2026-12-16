@@ -1,0 +1,2 @@
+Model Architecture,Best Epoch,Accuracy,Macro Precision,Macro Recall,Macro F1-Score
+Optimal Checkpointed Attention-MOGKAN,32,0.958653278204371,0.9583207042704505,0.9476225885431091,0.9506753507357601

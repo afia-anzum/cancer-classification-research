@@ -1,0 +1,2 @@
+Model Architecture,Accuracy,Macro Precision,Macro Recall,Macro F1-Score
+"Peak Attention-MOGKAN (MHSA + KAN, No Smoothing)",0.9574719432959244,0.923083356158596,0.9189515622383204,0.9193179850080662

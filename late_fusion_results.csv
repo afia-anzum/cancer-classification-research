@@ -1,0 +1,2 @@
+Model Architecture,Best Epoch,Accuracy,Macro Precision,Macro Recall,Macro F1-Score
+Cross-Modality Late-Fusion Transformer,33,0.9627879503839338,0.9583298123834243,0.9493804275433178,0.9517854668761344
