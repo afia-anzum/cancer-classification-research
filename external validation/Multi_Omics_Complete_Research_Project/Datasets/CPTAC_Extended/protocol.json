@@ -1,0 +1,13 @@
+{
+  "version": "CPTAC3-851-v1",
+  "pilot_control": "C3L-03378",
+  "run": "763658104cb6a49651c77efc7986f65efbcbe439ade2488227fda4bf692101cd",
+  "units": [
+    "log2(tpm_unstranded+1)",
+    "log2(reads_per_million_miRNA_mapped+1)",
+    "SeSAMe beta"
+  ],
+  "imputed": false,
+  "predictions": false,
+  "patient_count": 851
+}

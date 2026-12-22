@@ -1,0 +1,18 @@
+{
+  "dataset_sha256": "4b47ad5417cca9d1cdb83bcaceb7c00ea80c7e54b176984b152bf43440c8f5ed",
+  "experiment": "Seven-class adapted-model external pilot",
+  "seed": 42,
+  "train_samples": 280,
+  "validation_samples": 70,
+  "external_samples": 70,
+  "features": 1410,
+  "best_epoch": 4,
+  "tcga_validation_accuracy": 0.9857142857142858,
+  "external_correct": 61,
+  "external_accuracy": 0.8714285714285714,
+  "macro_precision": 0.8908424908424909,
+  "macro_recall": 0.8714285714285713,
+  "macro_f1": 0.8727508921882323,
+  "accuracy_ci95_low": 0.7733524405057483,
+  "accuracy_ci95_high": 0.9308589988466248
+}
